@@ -211,3 +211,5 @@ UPDATE_PACKAGE "luci-app-istoreenhance" "kiddin9/op-packages" "main" "pkg"
 UPDATE_PACKAGE "ks-cli" "kiddin9/op-packages" "main" "pkg"
 UPDATE_PACKAGE "linkease-app-entry" "kiddin9/op-packages" "main" "pkg"
 UPDATE_PACKAGE "luci-lib-linkeaseauth" "kiddin9/op-packages" "main" "pkg"
+# ----OpenWrt / iStoreOS 轻量定时自动签到 LuCI 插件----#
+UPDATE_PACKAGE "luci-app-autosign" "shamisen-dev/luci-app-autosign" "main"
