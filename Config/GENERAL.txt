@@ -291,3 +291,6 @@ CONFIG_PACKAGE_luci-app-timecontrol=y
 
 # luci-app-taskplan 任务设置2.0版
 CONFIG_PACKAGE_luci-app-taskplan=y
+
+# ----OpenWrt / iStoreOS 轻量定时自动签到 LuCI 插件----#
+CONFIG_PACKAGE_luci-app-autosign=y
