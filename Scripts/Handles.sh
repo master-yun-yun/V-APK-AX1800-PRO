@@ -287,7 +287,10 @@ find ./ -name "Makefile" -path "*/luci-app-sunpanel/*" -exec sed -i 's/PKG_VERSI
 # 4. 针对性修复 luci-app-pushbot，去除多余后缀
 find ./ -name "Makefile" -path "*/luci-app-pushbot/*" -exec sed -i 's/PKG_VERSION:=.*/PKG_VERSION:=1.0.0/g' {} +
 
-# 4. 针对性修复 luci-app-istoreenhance，去除多余后缀
+# 5. 针对性修复 luci-app-istoreenhance，去除多余后缀
 find ./ -name "Makefile" -path "*/luci-app-istoreenhance/*" -exec sed -i 's/PKG_VERSION:=.*/PKG_VERSION:=0.6.6/g' {} +
+
+# 6. 针对性修复 luci-lib-linkeaseauth，去除多余后缀
+find ./ -path '*/luci-lib-linkeaseauth/Makefile' -exec sed -i -E '/^[[:space:]]*PKG_VERSION[[:space:]]*:?=/ s/-r([0-9]+)[[:space:]]*$/.\1/' {} +
 
 echo "APK 兼容版本号修复完成！"
